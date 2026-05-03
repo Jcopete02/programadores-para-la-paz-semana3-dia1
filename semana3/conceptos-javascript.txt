@@ -1,47 +1,47 @@
 Conceptos básicos de JavaScript – Semana 3 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Jhoimar David Copete Arrollo
+Fecha: 3/05/2026
+Nombre de la rama:Jhoimar-Copete
 
 Responde con tus propias palabras.
 
 1. ¿Qué es JavaScript?
 
-Respuesta:
+Respuesta: Es un leguage de programación que se usa más que todo para la iteración en páginas u otros proyectos. En una páginas web este lenguaje de programaciónse encargar de que los botones, formularíos y otros funciones correctamente.
 
 2. ¿Qué permite hacer Node.js en esta clase?
 
-Respuesta:
+Respuesta: Node.Js me permite usar JavaScript libremente en mi ordenador
 
 3. ¿Qué hace el comando node algoritmo-verificacion.js?
 
-Respuesta:
+Respuesta: El comando node ejecuta el archivo, en este caso "node algoritmo-verificacion.js"
 
 4. ¿Qué es una variable?
 
-Respuesta:
+Respuesta: Una variable es como una carpeta que se asigna un nombre o etiqueta donde guardamos información que luego podemos modificar.
 
 5. ¿Para qué se usa const?
 
-Respuesta:
+Respuesta: Se usa para declarar una variable que no va cambiar de valor, por ejemplo: La variable "Propuesta" en el archivo decision-comunitaria.js
 
 6. ¿Para qué se usa let?
 
-Respuesta:
+Respuesta: A diferencia del const, el let se uan para declarar variables que si se pueden modificar.
 
 7. ¿Qué significa if?
 
-Respuesta:
+Respuesta: significa si. y es una condición que evalua si algo se cumple y se ejecuta solo si se comple dicha condición
 
 8. ¿Qué significa else?
 
-Respuesta:
+Respuesta: significa no. es la otra parte del if que se ejecuta si la condición del if no se cumple
 
 9. ¿Por qué una decisión en programación se parece a una decisión responsable en internet?
 
-Respuesta:
-
+Respuesta: En algunos casos primero uno analiza la situación antes de actuar. En programación, se evalúa una condición para decidir qué hacer; en internet, debemos verificar la información antes de compartirla.
+ 
 10. ¿Cómo se relaciona este ejercicio con la verificación de información?
 
-Respuesta:
+Respuesta: Este ejercicio enseña a analizar información antes de tomar una decisión. Así como en un programa se evalúan condiciones para tomar una decisión correcta, tambien nosotros debemos revisar si una información es verdadera y confiable antes de creer en ella o compartirla.
